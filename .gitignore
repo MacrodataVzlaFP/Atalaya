@@ -1,0 +1,16 @@
+# PowerShell
+*.ps1xml
+*.psd1.bak
+
+# Credenciales / configuración sensible
+*.env
+config.local.json
+secrets.json
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
